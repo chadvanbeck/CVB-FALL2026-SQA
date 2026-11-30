@@ -1,0 +1,16 @@
+SQA Fuzzing Results
+Methods tested: 10
+Test cases: 800
+
+parser.checkIfWeirdYAML: 72 passed, 8 exceptions
+parser.keyMiner: 80 passed, 0 exceptions
+parser.getKeyRecursively: 80 passed, 0 exceptions
+parser.getValsFromKey: 80 passed, 0 exceptions
+parser.checkIfValidHelm: 72 passed, 8 exceptions
+parser.update_json_paths: 72 passed, 8 exceptions
+parser.getSingleDict4MultiDocs: 72 passed, 8 exceptions
+graphtaint.getYAMLFiles: 72 passed, 8 exceptions
+graphtaint.constructHelmString: 72 passed, 8 exceptions
+graphtaint.getValidTaints: 72 passed, 8 exceptions
+
+Exceptions from invalid inputs are not automatically bugs.

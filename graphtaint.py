@@ -6,8 +6,10 @@ Construct taint graphs based on weakness types
 import constants
 import parser 
 import os 
+from forensics import forensic_trace
 from itertools import combinations
 
+@forensic_trace
 def getYAMLFiles(path_to_dir):
     valid_  = [] 
     for root_, dirs, files_ in os.walk( path_to_dir ):
@@ -18,6 +20,7 @@ def getYAMLFiles(path_to_dir):
                valid_.append(full_p_file)
     return valid_ 
 
+@forensic_trace
 def constructHelmString(hiera_tuple): 
     str2ret  = constants.YAML_SKIPPING_TEXT 
     upper_key, key, _ = hiera_tuple 
@@ -51,6 +54,7 @@ def getMatchingTemplates(path2script, hierarchy_ls):
                         templ_list.append( (template_file, helm_string ) )
     return templ_list
 
+@forensic_trace
 def getValidTaints(  lis_template_matches ): 
     '''
     provides a mapping between the key where the secret occurred and the 

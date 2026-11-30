@@ -1,0 +1,404 @@
+{
+  "total_methods": 10,
+  "total_tests": 800,
+  "results": [
+    {
+      "method": "parser.checkIfWeirdYAML",
+      "tests": 80,
+      "passed": 72,
+      "errors": 8
+    },
+    {
+      "method": "parser.keyMiner",
+      "tests": 80,
+      "passed": 80,
+      "errors": 0
+    },
+    {
+      "method": "parser.getKeyRecursively",
+      "tests": 80,
+      "passed": 80,
+      "errors": 0
+    },
+    {
+      "method": "parser.getValsFromKey",
+      "tests": 80,
+      "passed": 80,
+      "errors": 0
+    },
+    {
+      "method": "parser.checkIfValidHelm",
+      "tests": 80,
+      "passed": 72,
+      "errors": 8
+    },
+    {
+      "method": "parser.update_json_paths",
+      "tests": 80,
+      "passed": 72,
+      "errors": 8
+    },
+    {
+      "method": "parser.getSingleDict4MultiDocs",
+      "tests": 80,
+      "passed": 72,
+      "errors": 8
+    },
+    {
+      "method": "graphtaint.getYAMLFiles",
+      "tests": 80,
+      "passed": 72,
+      "errors": 8
+    },
+    {
+      "method": "graphtaint.constructHelmString",
+      "tests": 80,
+      "passed": 72,
+      "errors": 8
+    },
+    {
+      "method": "graphtaint.getValidTaints",
+      "tests": 80,
+      "passed": 72,
+      "errors": 8
+    }
+  ],
+  "exceptions": [
+    {
+      "method": "parser.checkIfWeirdYAML",
+      "test": 1,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfWeirdYAML",
+      "test": 11,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfWeirdYAML",
+      "test": 21,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfWeirdYAML",
+      "test": 31,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfWeirdYAML",
+      "test": 41,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfWeirdYAML",
+      "test": 51,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfWeirdYAML",
+      "test": 61,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfWeirdYAML",
+      "test": 71,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfValidHelm",
+      "test": 1,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfValidHelm",
+      "test": 11,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfValidHelm",
+      "test": 21,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfValidHelm",
+      "test": 31,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfValidHelm",
+      "test": 41,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfValidHelm",
+      "test": 51,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfValidHelm",
+      "test": 61,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.checkIfValidHelm",
+      "test": 71,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.update_json_paths",
+      "test": 1,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.update_json_paths",
+      "test": 11,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.update_json_paths",
+      "test": 21,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.update_json_paths",
+      "test": 31,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.update_json_paths",
+      "test": 41,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.update_json_paths",
+      "test": 51,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.update_json_paths",
+      "test": 61,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.update_json_paths",
+      "test": 71,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.getSingleDict4MultiDocs",
+      "test": 1,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.getSingleDict4MultiDocs",
+      "test": 11,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.getSingleDict4MultiDocs",
+      "test": 21,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.getSingleDict4MultiDocs",
+      "test": 31,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.getSingleDict4MultiDocs",
+      "test": 41,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.getSingleDict4MultiDocs",
+      "test": 51,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.getSingleDict4MultiDocs",
+      "test": 61,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "parser.getSingleDict4MultiDocs",
+      "test": 71,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getYAMLFiles",
+      "test": 1,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getYAMLFiles",
+      "test": 11,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getYAMLFiles",
+      "test": 21,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getYAMLFiles",
+      "test": 31,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getYAMLFiles",
+      "test": 41,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getYAMLFiles",
+      "test": 51,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getYAMLFiles",
+      "test": 61,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getYAMLFiles",
+      "test": 71,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.constructHelmString",
+      "test": 1,
+      "input_type": "invalid",
+      "error": "ValueError"
+    },
+    {
+      "method": "graphtaint.constructHelmString",
+      "test": 11,
+      "input_type": "invalid",
+      "error": "ValueError"
+    },
+    {
+      "method": "graphtaint.constructHelmString",
+      "test": 21,
+      "input_type": "invalid",
+      "error": "ValueError"
+    },
+    {
+      "method": "graphtaint.constructHelmString",
+      "test": 31,
+      "input_type": "invalid",
+      "error": "ValueError"
+    },
+    {
+      "method": "graphtaint.constructHelmString",
+      "test": 41,
+      "input_type": "invalid",
+      "error": "ValueError"
+    },
+    {
+      "method": "graphtaint.constructHelmString",
+      "test": 51,
+      "input_type": "invalid",
+      "error": "ValueError"
+    },
+    {
+      "method": "graphtaint.constructHelmString",
+      "test": 61,
+      "input_type": "invalid",
+      "error": "ValueError"
+    },
+    {
+      "method": "graphtaint.constructHelmString",
+      "test": 71,
+      "input_type": "invalid",
+      "error": "ValueError"
+    },
+    {
+      "method": "graphtaint.getValidTaints",
+      "test": 1,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getValidTaints",
+      "test": 11,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getValidTaints",
+      "test": 21,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getValidTaints",
+      "test": 31,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getValidTaints",
+      "test": 41,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getValidTaints",
+      "test": 51,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getValidTaints",
+      "test": 61,
+      "input_type": "invalid",
+      "error": "TypeError"
+    },
+    {
+      "method": "graphtaint.getValidTaints",
+      "test": 71,
+      "input_type": "invalid",
+      "error": "TypeError"
+    }
+  ]
+}

@@ -14,6 +14,7 @@ import pathlib as pl
 import re
 import subprocess
 import os
+from forensics import forensic_trace
 
 #update basepath
 base_path = r" "
@@ -21,6 +22,7 @@ base_path = r" "
 key_jsonpath_mapping = {}
 
     
+@forensic_trace
 def checkIfWeirdYAML(yaml_script):
     '''
     to filter invalid YAMLs such as ./github/workflows/ 
@@ -31,6 +33,7 @@ def checkIfWeirdYAML(yaml_script):
     return val 
 
 
+@forensic_trace
 def keyMiner(dic_, value):
   '''
   If you give a value, then this function gets the corresponding key, and the keys that call the key 
@@ -53,6 +56,7 @@ def keyMiner(dic_, value):
 
 
 
+@forensic_trace
 def getKeyRecursively(  dict_, list2hold,  depth_ = 0  ) :
     '''
     gives you ALL keys in a regular/nested dictionary 
@@ -109,6 +113,7 @@ def checkIfValidK8SYaml(path2yaml):
 
 
 
+@forensic_trace
 def getValsFromKey(dict_, target, list_holder  ):
     '''
     If you give a key, then this function gets the corresponding values 
@@ -126,6 +131,7 @@ def getValsFromKey(dict_, target, list_holder  ):
                     for ls in value:
                         getValsFromKey(ls, target, list_holder)
 
+@forensic_trace
 def checkIfValidHelm(path_script):
     val_ret = False 
     if ( (constants.HELM_KW in path_script) or (constants.CHART_KW in path_script) or (constants.SERVICE_KW in path_script) or (constants.INGRESS_KW in path_script)  or(constants.HELM_DEPLOY_KW in path_script) or (constants.CONFIG_KW in path_script) )  and (constants.VALUE_KW in path_script) :
@@ -297,6 +303,7 @@ def find_json_path_keys(json_file, parent_path='', paths=None):
 """"The following function is used to update the json path in the key_jsonpath_mapping dictionary.
 Useful in MultiYaml file format but redundant in single yaml Need to merge with the above function """
 
+@forensic_trace
 def update_json_paths (paths):
     #[3].metadata.name --> .metadata.name
     regex_remove_initial_index = re.compile("^/?(\[)([0-9])+(\])")
@@ -362,6 +369,7 @@ def show_line_for_paths(  filepath, key): #key_jsonpath_mapping is a global dict
 
 
 
+@forensic_trace
 def getSingleDict4MultiDocs( lis_dic ):
     dict2ret = {} 
     key_lis  = []

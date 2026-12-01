@@ -111,11 +111,7 @@ The GitHub Actions run is also available at the link in Section 4.
 
 ## 7. Lessons learned
 
-This project helped me understand how testing and logging work together. Fuzz testing is useful because it can quickly try a lot of different inputs that I might not think of when testing manually. I also learned that an exception is not always a confirmed bug, especially when the input is invalid.
-
-The forensic logs made it easier to see which functions ran and which ones raised errors. I learned to record useful details without logging the actual input data.
-
-GitHub Actions was useful because the tests run again when code is pushed. It also made me pay attention to dependencies and Python versions so the tests would work in a clean environment.
+The most useful part of this project was getting GitHub Actions to run my tests automatically whenever I pushed changes. I also learned that the 56 exceptions I recorded weren't necessarily bugs since they came from inputs I intentionally made invalid. The forensic logs helped me see when functions started, finished, or had errors, which made it easier to check what happened during testing.
 
 ## 8. Issues and future improvements
 
@@ -143,4 +139,5 @@ To reproduce the testing on Windows with Python 3.11:
 5. Open evidence/forensics.jsonl to see the forensic logs.
 
 The GitHub Actions workflow also runs the fuzzing script automatically whenever code is pushed to main.
+
 
